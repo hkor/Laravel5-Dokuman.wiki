@@ -1,7 +1,7 @@
 Yazarlar
 --------
-Dursun Ali Keskin
-Hakan Kör
+### Dursun Ali Keskin
+### Hakan Kör
 --------
 
 Önsöz
