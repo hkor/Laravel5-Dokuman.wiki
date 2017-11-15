@@ -38,11 +38,13 @@ GNU / Linux dağıtımı: $HOME/.config/composer/vendor/bin
 Kurulumdan sonra, laravel new  komutu sizin belirlediğiniz dizine güncel bir laravel kurulumu oluşturur. örneğin,  laravel new blog komutu blog isminde laravelin tüm bileşenlerini içeren yeni bir laravel kurulumu yapar.
 
 laravel new blog
+
 **Composer Aracılığıyla Proje Oluşturma**
 
 Alternatif olarak, terminal üzerinde Composer create-project komutuyla laravel kurulumu yapılabilir.
 
-composer create-project --prefer-dist laravel/laravel blog
+`composer create-project --prefer-dist laravel/laravel blog`
+
 Yerel Geliştirme Sunucusu
 
 Eğer PHP’yi yerel olarak yüklediyseniz ve uygulamalarınız üretmek için PHP’nin dahili sunucusunu kullanmak istiyorsanız serve Artisan  komutunu kullanabilirsiniz. Bu komut, http: // localhost: 8000 adresinde bir geliştirme sunucusu başlatacaktır:
