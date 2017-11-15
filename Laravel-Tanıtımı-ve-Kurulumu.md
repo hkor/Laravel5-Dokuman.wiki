@@ -31,13 +31,13 @@ Laravel komutlarını yönetmek için Composer kullanır. Bu yüzden, Laravel ku
 
 composer global require "laravel/installer"
 $ PATH içinde Composer’ın sisteminizde vendor bin dizini koyduğundan emin olun, böylece laravel sistem tarafından çalıştırılabilir. Bu dizin işletim sisteminiz üzerinden farklı yerde olabilir; Ancak,
-MacOS: $HOME/.composer/vendor/bin
+`MacOS: $HOME/.composer/vendor/bin`
 
-GNU / Linux dağıtımı: $HOME/.config/composer/vendor/bin
+`GNU / Linux dağıtımı: $HOME/.config/composer/vendor/bin`
 
 Kurulumdan sonra, laravel new  komutu sizin belirlediğiniz dizine güncel bir laravel kurulumu oluşturur. örneğin,  laravel new blog komutu blog isminde laravelin tüm bileşenlerini içeren yeni bir laravel kurulumu yapar.
 
-laravel new blog
+`laravel new blog`
 
 **Composer Aracılığıyla Proje Oluşturma**
 
@@ -45,34 +45,34 @@ Alternatif olarak, terminal üzerinde Composer create-project komutuyla laravel 
 
 `composer create-project --prefer-dist laravel/laravel blog`
 
-Yerel Geliştirme Sunucusu
+**Yerel Geliştirme Sunucusu**
 
 Eğer PHP’yi yerel olarak yüklediyseniz ve uygulamalarınız üretmek için PHP’nin dahili sunucusunu kullanmak istiyorsanız serve Artisan  komutunu kullanabilirsiniz. Bu komut, http: // localhost: 8000 adresinde bir geliştirme sunucusu başlatacaktır:
 
-php artisan serve
+`php artisan serve`
 Tabi , daha güçlü geliştirme seçenekleri Homestead ve Valet sayesinde sağlanabilir.
 
 **Configuration (Yapılandırma)**
 
-Public Directory (Genel Dizin)
+**Public Directory (Genel Dizin)**
 
 Laravel’i kurduktan sonra, web sunucunuzun belge / web kök dizini genel dizin olacak şekilde yapılandırılmalıdır. Bu dizindeki index.php, uygulamanıza gelen tüm HTTP isteklerinin ön denetleyicisidir.
 
-Configuration Files (Yapılandırma Dosyaları)
+**Configuration Files (Yapılandırma Dosyaları)**
 
 laravel Framework için tüm yapılandırma dosyaları config dizini içinde saklanmaktadır. Her bir seçenek belgelenmiştir, Böylece.  size sunulan seçeneklerle tüm dosyaları incelemekten çekinmeyin ve aşina olun.
 
-Directory Permissions (Dizin İzinleri)
+**Directory Permissions (Dizin İzinleri)**
 
 Laravel kurulumu yapıldıktan sonra, bazı izinlerin yapılandırılmasına ihtiyaç duyulur. Dizinlerdeki storage ve bootstrap/cache dizinleri web sunucu tarafından yazılabilir olamalıdır yoksa Laravel çalışmayacaktır. Eğer Homestead sanal makina kullanılırsa, bu izinler zaten ayarlıdır.
 
-Application Key (Uygulama Anahtarı)
+**Application Key (Uygulama Anahtarı)**
 
 Kurulum yapıldıktan sonra yapılması gereken sonraki işlem, rastgele bir metinle uygulama anahtarı  ayarlamaktır.  Eğer kurulumu Composer veya Laravel installer aracılığı ile yaptıysanız, the php artisan key:generate command komutu ile bu anahtar zaten ayarlanmıştır.
 
 Genellikle, bu dizi 32 karakter uzunluğundadır. Anahtar, .env ortam dosyasında ayarlanabilir. .env.example dosyasını .env olarak yeniden adlandırmadıysanız, şimdi yapmanız gerekir. Eğer uygulama anahtarı ayarlanmadı ise sizin kullanıcı oturumu ve diğer şirelenmiş verileriniz güvenli olmayacaktır.
 
-Ek Yapılandırmalar (Additional Configuration)
+**Ek Yapılandırmalar (Additional Configuration)**
 
 Laravel bu kısımlar dışında diğer yapılandırmalara neredeyse hiç ihtiyaç duymaz. Siz geliştirmeye başlamak için özgürsünüz. Ancak,  config/app.php  dosyasını ve bu dökümanları gözden geçirmelisiniz. Döküman birkaç seçenek içerir, örneğin timezone ve locale ve siz kendi uygulamanıza değiştirebilirsiniz.
 
@@ -84,23 +84,23 @@ Session
 Web Sunucu Yapılandırma (Web Server Configuration)
 Url’lerin Güzelleştirilmesi
 
-Apache
+**Apache**
 
 Laravel, public dizininde /.htaccess dosyası içerirki index.php olmaksızın URL’ler sağlar. Apache ile Laravel hizmet vermeden önce, Before serving Laravel with Apache, mod_rewritemodule açıldığından emin olun, böylece  .htaccess dosyası sunucu tarafından yetkilendirilir.
 
 Laravel ile birlikte gelen .htaccess dosyası Apache yüklemenizle çalışmazsa, şu alternatifi deneyin:
 
-Options +FollowSymLinks
-RewriteEngine On
+`Options +FollowSymLinks`
+`RewriteEngine On`
 
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^ index.php [L]
-Nginx
+`RewriteCond %{REQUEST_FILENAME} !-d`
+`RewriteCond %{REQUEST_FILENAME} !-f`
+`RewriteRule ^ index.php [L]`
+`Nginx`
 
 Eğer  Nginx kullanılıyorsa, sitenizin yapılandırmasında aşağıdaki kod parçası tüm istekleri index.php ön denetleyicisine yönlendirecek.
 
-location / {
-    try_files $uri $uri/ /index.php?$query_string;
-}
+`location / {`
+    `try_files $uri $uri/ /index.php?$query_string;`
+`}`
 Tabiki,  Homestead ve Valet kullanıldığında, Yapılandırılmış URL’ler otomatik yapılacaktır.
