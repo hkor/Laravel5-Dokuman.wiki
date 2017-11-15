@@ -31,8 +31,6 @@ Laravel komutlarını yönetmek için Composer kullanır. Bu yüzden, Laravel ku
 composer global require "laravel/installer"
 $ PATH içinde Composer’ın sisteminizde vendor bin dizini koyduğundan emin olun, böylece laravel sistem tarafından çalıştırılabilir. Bu dizin işletim sisteminiz üzerinden farklı yerde olabilir; Ancak,
 
-Make sure to place composer’s system-wide vendor bin directory in your $PATH so the laravel executable can be located by your system. This directory exists in different locations based on your operating system; however, Bazı bilinen yerler şunlardır:
-
 MacOS: $HOME/.composer/vendor/bin
 
 GNU / Linux dağıtımı: $HOME/.config/composer/vendor/bin
