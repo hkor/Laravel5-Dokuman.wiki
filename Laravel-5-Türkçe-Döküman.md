@@ -1,7 +1,6 @@
 Yazarlar
 --------
 Dursun Ali Keskin
-
 Hakan Kör
 --------
 
