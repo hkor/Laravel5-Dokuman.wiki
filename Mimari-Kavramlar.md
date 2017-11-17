@@ -4,4 +4,6 @@
 #Servis Sağlayıcılara Odaklanma
 
 **Giriş**
-`<justify>`"Gerçek dünyada" herhangi bir aracı kullanırken, bu aracın nasıl çalıştığı anladığımızda, kendinden emin hissederiz. Uygulama geliştirmede bu durum farklı değildir. Geliştirme araçlarınızın nasıl çalıştığını anladığınızda, bunları kullanırken daha rahat ve kendinden emin hissedersiniz.`</justify>`
+
+"Gerçek dünyada" herhangi bir aracı kullanırken, bu aracın nasıl çalıştığı anladığımızda, kendinden emin hissederiz. Uygulama geliştirmede bu durum farklı değildir. Geliştirme araçlarınızın nasıl çalıştığını anladığınızda, bunları kullanırken daha rahat ve kendinden emin hissedersiniz.
+
