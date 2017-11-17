@@ -20,3 +20,6 @@ Bu dokümanın amacı, Laravel Framework'ün nasıl çalıştığına dair kulla
 ### Öncelikli Şeyler
 Bir Laravel uygulamasında tüm isteklerin giriş noktası `public/index.php` dosyasıdır.Tüm istekler web sunucusu yapılandırılması sayesinde(Apache / Nginx)   bu dosyaya yönlenir. index.php dosyası fazla kod içermez. Daha doğrusu, framework'ün arka planının yüklenmesi için basit bir başlangıç noktasıdır.
 
+Index.php dosyası Composer tarafından oluşturulan otomatik yükleyici tanımlamasını yükler ve daha sonra Bootstrap / app.php komut dosyasından Laravel uygulamasının bir örneğini alır. Laravel'in kendisi tarafından yapılan ilk iş, uygulamanın bir örneğini oluşturmaktır. Bknz(service container).
+
+### HTTP / Console Kernels
