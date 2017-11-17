@@ -13,3 +13,5 @@
 
 "Gerçek dünyada" herhangi bir aracı kullanırken, bu aracın nasıl çalıştığı anladığımızda, kendinden emin hissederiz. Uygulama geliştirmede bu durum farklı değildir. Geliştirme araçlarınızın nasıl çalıştığını anladığınızda, bunları kullanırken daha rahat ve kendinden emin hissedersiniz.
 
+bu dökümanın amacı, Laravel Framework'ün nasıl çalıştığına dair kullanışlı ve üst düzey bilgiler sunmaktır.Genel Faremwork yapısını daha iyi tanıtarak, her şey daha az "büyülü" hissedilirr ve uygulamalarınızı geliştirmeye kendinizden emin olabilirsiniz.
+
