@@ -22,6 +22,6 @@ Bir Laravel uygulamasında tüm isteklerin giriş noktası `public/index.php` do
 
 Index.php dosyası Composer tarafından oluşturulan otomatik yükleyici tanımlamasını yükler ve daha sonra Bootstrap / app.php komut dosyasından Laravel uygulamasının bir örneğini alır. Laravel'in kendisi tarafından yapılan ilk iş, uygulamanın bir örneğini oluşturmaktır. Bknz(service container).
 
-### HTTP / Console Kernels
+### HTTP / Konsol Çekirdekleri
 
 Sonra, gelen istek, uygulamaya giren istek türüne bağlı olarak HTTP çekirdeği veya konsol çekirdeğine gönderilir.Bu iki çekirdek, tüm taleplerin bir uçtan bir uca aktığı merkez konum olarak hizmet eder. Şimdilik, yalnızca `app/Http/Kernel.php`'de bulunan HTTP çekirdeğine odaklanalım.
